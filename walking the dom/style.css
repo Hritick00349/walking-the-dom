@@ -1,0 +1,11 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.box{
+    height: 30px;
+    width: 30px;
+    padding: 20px;
+    margin: 10px;
+    border: 4px solid rgb(8, 8, 8);
+}
